@@ -1,0 +1,31 @@
+{
+  "pages": {
+    "en": {
+      "Absagen": "Cancel",
+      "Als Nächstes: {0} am {1}{2}.": "Next up: {0} on {1}{2}.",
+      "Anstehende Termine": "Upcoming events",
+      "Anwesend: {0}": "Present: {0}",
+      "Anwesenheit erfassen": "Record attendance",
+      "Anwesenheit je Termin": "Attendance per event",
+      "Anwesenheit zuletzt": "Latest attendance",
+      "Anwesenheit: {0}": "Attendance: {0}",
+      "Kein Termin geplant — zuletzt war „{0}“ am {1}.": "No event scheduled — last was \"{0}\" on {1}.",
+      "Kommende Termine": "Upcoming events",
+      "Mitglieder je Stimme": "Members per voice part",
+      "Neuer Termin": "New event",
+      "Nicht erfasst": "Not recorded",
+      "Nichts geplant — lege den nächsten Termin an.": "Nothing scheduled — create the next event.",
+      "Nichts geplant — {0} abgesagt.": "Nothing scheduled — {0} canceled.",
+      "Noch in Planung": "Still in planning",
+      "Noch keine Anwesenheit erfasst — starte mit dem letzten Termin.": "No attendance recorded yet — start with the last event.",
+      "Noch keine Termine — lege den ersten Termin für den Chor an.": "No events yet — create the first event for the choir.",
+      "Ohne Titel": "Untitled",
+      "Stimme": "Voice part",
+      "Termin absagen": "Cancel event",
+      "{0} anwesend": "{0} present",
+      "{0} entschuldigt": "{0} excused",
+      "{0} gefehlt": "{0} absent"
+    }
+  },
+  "v": 1
+}

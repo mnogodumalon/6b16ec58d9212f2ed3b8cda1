@@ -1,0 +1,29 @@
+{
+  "entities": {
+    "Mitglieder": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Pure master data of choir members without numeric or date fields, so no formulas or defaults apply."
+    },
+    "Termine": {
+      "placeholders_set": 4,
+      "defaults_keys": [
+        "beginn",
+        "status"
+      ],
+      "computed_keys": [
+        "_termin_dauer_stunden"
+      ],
+      "reason": "The beginn/ende pair gets a virtual duration in hours for the summary line; there is no real duration field, price or quantity, so no further formulas."
+    },
+    "Anwesenheiten": {
+      "placeholders_set": 3,
+      "defaults_keys": [
+        "anwesenheitsstatus"
+      ],
+      "computed_keys": [],
+      "reason": "No formulas, as the form only links an appointment and a member with a status and has no numeric or date fields to compute."
+    }
+  }
+}
